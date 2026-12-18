@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.novatorius/siren-affiliates",
+  "title": "Siren Affiliates",
+  "description": "Build, manage, and analyze affiliate, referral, and partner incentive programs with AI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.sirenaffiliates.com/",
+  "icons": [
+    {
+      "src": "https://www.sirenaffiliates.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.sirenaffiliates.com/mcp"
+    }
+  ]
+}
