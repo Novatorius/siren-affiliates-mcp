@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.novatorius/siren-affiliates",
+  "name": "io.github.Novatorius/siren-affiliates",
   "title": "Siren Affiliates",
   "description": "Build, manage, and analyze affiliate, referral, and partner incentive programs with AI.",
   "version": "1.0.0",
